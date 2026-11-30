@@ -1,0 +1,17 @@
+.caixa {
+  background-color: #16181f;
+  padding: 2rem;
+  border-radius: 6px;
+  border: 1px solid #d97706;
+}
+
+.titulo {
+  color: #e60000;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.paragrafo {
+  margin-bottom: 1rem;
+  color: #cccccc;
+}

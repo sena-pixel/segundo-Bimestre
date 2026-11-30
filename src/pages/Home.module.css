@@ -1,0 +1,28 @@
+.hero {
+  background-color: #120f0d;
+  border-left: 4px solid #d97706;
+  padding: 2.5rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+}
+
+.titulo {
+  font-size: 2.2rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.subtitulo {
+  font-size: 1.1rem;
+  color: #cccccc;
+  margin-bottom: 1.5rem;
+}
+
+.alerta {
+  background-color: rgba(179, 0, 0, 0.15);
+  border: 1px solid #120f0d;
+  padding: 1rem;
+  border-radius: 4px;
+  color: #ff6666;
+  font-weight: 500;
+}

@@ -1,0 +1,18 @@
+.tituloPagina {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 2px solid #d97706;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+.descricaoPagina {
+  color: #aaaaaa;
+  margin-bottom: 2rem;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}

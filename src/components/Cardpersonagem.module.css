@@ -1,0 +1,45 @@
+.card {
+  background-color: #16181f;
+  border: 1px solid #2b2e3b;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #d97706;
+}
+
+.imagem {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.conteudo {
+  padding: 1.2rem;
+}
+
+.titulo {
+  font-size: 1.25rem;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #d97706;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.8rem;
+}
+
+.texto {
+  font-size: 0.95rem;
+  color: #b8b8b8;
+}
