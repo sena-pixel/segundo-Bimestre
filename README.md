@@ -1,16 +1,35 @@
-# React + Vite
+# ☣️ Biohazard Archive — Dossiê Resident Evil
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Portal informativo desenvolvido em **React** com estética inspirada no universo de *Resident Evil*. O projeto funciona como um banco de dados interativo (SPA) reunindo registros sobre os sobreviventes, os jogos clássicos da franquia e os incidentes envolvendo a Corporação Umbrella.
 
-Currently, two official plugins are available:
+## 🚀 Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Navegação SPA (Single Page Application):** Transição instantânea entre páginas sem recarregamento utilizando `react-router-dom`.
+- **Páginas Temáticas:**
+  - **Início:** Apresentação do arquivo confidencial de Raccoon City.
+  - **Personagens:** Perfis dos principais agentes e sobreviventes (Leon S. Kennedy, Jill Valentine, Claire Redfield, entre outros) construídos com componentes reutilizáveis.
+  - **Jogos:** Linha do tempo e marcos principais da saga *survival horror*.
+  - **Umbrella Corp:** Dossiê sobre a corporação farmacêutica e suas armas bio-orgânicas.
+- **Estilização Modular:** Estilos isolados por componente com **CSS Modules** e tema escuro personalizado.
 
-## React Compiler
+## 🛠️ Tecnologias Utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [React Router DOM](https://reactrouter.com/)
+- CSS Modules
 
-## Expanding the Oxlint configuration
+## 📂 Estrutura de Pastas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+dossie-resident-evil/
+├── public/
+├── src/
+│   ├── assets/          # Imagens locais dos personagens e elementos visuais
+│   ├── components/      # Componentes fixos e reutilizáveis (Navbar, Rodape, CardPersonagem)
+│   ├── pages/           # Páginas da aplicação (Home, Personagens, Jogos, Umbrella)
+│   ├── App.jsx          # Configuração das rotas principais
+│   ├── index.css        # Reset global e variáveis base
+│   └── main.jsx         # Ponto de entrada da aplicação
+├── index.html
+└── package.json
